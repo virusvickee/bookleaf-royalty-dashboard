@@ -1,0 +1,12 @@
+.env*
+node_modules/
+*.pdf
+bookleaf_sample_data*.json
+*.pem
+*.key
+*.pfx
+.aws/
+.codex/
+.agents/
+private/
+.local/

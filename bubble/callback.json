@@ -1,0 +1,9 @@
+{
+  "requestId": "fixture-1",
+  "authorId": "A1",
+  "completedAt": "2026-12-21T13:55:16.609Z",
+  "status": "Success",
+  "subject": "Your BookLeaf royalty summary",
+  "message": "Dear Ananya Rao,\n\nHere is a closer look at your book sales and royalties.\n\nWhere the River Turns — 842 copies sold\nEarned ₹33,680.00 · Paid ₹24,700.00 · Pending ₹8,980.00\n\nA Sky Full of Letters — 516 copies sold\nEarned ₹15,480.00 · Paid ₹15,480.00 · Pending ₹0.00\n\nThe Last Monsoon — 210 copies sold\nEarned ₹7,350.00 · Paid ₹0.00 · Pending ₹7,350.00\n\nPostcards from Home — In production (not yet published)\n\nYour totals\nEarned ₹56,510.00 · Paid ₹40,180.00 · Pending ₹16,330.00\n\nRoyalties follow a quarterly cycle. Payment is normally expected within 45 days after the relevant quarter ends.\n\nThank you for sharing your work with our readers.\n\nWarm regards,\nBookLeaf Publishing",
+  "error": ""
+}

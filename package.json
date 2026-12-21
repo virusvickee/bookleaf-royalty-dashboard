@@ -1,0 +1,11 @@
+{
+  "name": "bookleaf-royalty-workspace",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node preview/server.js",
+    "build": "node scripts/export.js",
+    "test": "node --test"
+  }
+}

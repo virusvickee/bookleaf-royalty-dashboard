@@ -1,0 +1,122 @@
+*{box-sizing:border-box}
+:root{--ink:#153e38;--muted:#647670;--border:#e0e6df;--paper:#f6f7f2;color:var(--ink);background:var(--paper);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+body,h1,h2,p{margin:0}
+h1,h2,.brand,.totals b{font:normal 42px/1.15 Georgia,serif;letter-spacing:-1.4px}
+h2{font-size:25px;letter-spacing:-.6px}
+p,em,footer{color:var(--muted)}
+p{margin-top:8px}
+em{display:block;font:13px/1.6 "Segoe UI",sans-serif}
+small{font-weight:600;letter-spacing:2px;font-size:11px}
+button,input,select{color:inherit;font:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;cursor:pointer;background:none;border:0;padding:0}
+button:hover{color:#33796b}
+button.primary{background:var(--ink);border-radius:9px;padding:12px 19px;color:white;font-size:14px}
+button.primary:hover{background:#246057}
+input,select,.row button{background:white;border:1px solid #ccd6ce;border-radius:8px;padding:10px 13px;min-width:0}
+:focus-visible{outline:3px solid #d08737;outline-offset:2px}
+main,header>div{max-width:1180px;width:92%;margin:auto}
+.brand{display:inline-flex;align-items:center;font-size:29px;gap:9px;font-weight:bold}
+.brand svg{height:32px;width:32px}
+.welcome{display:grid;grid-template-columns:1fr 1fr;max-width:960px;margin:clamp(24px,10vh,120px) auto;background:white;border-radius:24px;overflow:hidden;border:1px solid var(--border);box-shadow:0 22px 65px #193c2e0b}
+.welcome section{background:var(--ink);color:white;display:flex;flex-direction:column;justify-content:space-between;gap:60px;padding:42px 48px 0}
+.welcome section small{color:#ffcc88}
+.welcome h1{margin:12px 0;font-size:55px}
+.welcome .scene{width:100%;margin-top:-42px}
+form{padding:65px 14%;align-self:center}
+form h2{font-size:35px}
+form label{display:block;font-weight:600;margin-top:24px;font-size:14px}
+form input{width:100%;margin-top:6px;font-weight:400}
+form .primary{width:100%;margin-top:22px}
+hr{border:none;border-top:1px solid var(--border);margin:30px 0 20px}
+.row{display:flex;gap:10px;margin-top:11px}
+.row button{flex:1;font-size:14px}
+.hint{font-size:13px;margin-top:16px}
+header{background:white;border-bottom:1px solid var(--border)}
+header>div,.account,nav,.head,.toolbar{display:flex;align-items:center}
+header>div{gap:7%;height:80px}
+.account{gap:10px;margin-left:auto;font-weight:600;font-size:14px}
+.account button{padding:10px;margin-left:7px}
+.avatar{width:36px;height:36px;background:#e6efe7;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:600}
+nav{gap:28px;height:100%}
+nav button{color:var(--muted);font-size:14px;font-weight:500;height:100%;border-bottom:3px solid transparent;padding-top:3px}
+nav .active{border-color:var(--ink);color:var(--ink);font-weight:600}
+.head{justify-content:space-between;margin:44px 0 29px;gap:15px;flex-wrap:wrap}
+.back{margin-top:27px}
+.back+.head{margin-top:18px}
+.totals{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px;margin-bottom:30px}
+article,.panel,dialog{border:1px solid var(--border);border-radius:16px;background:white;overflow:hidden}
+article{position:relative;padding:28px}
+article span{color:var(--muted);font-size:14px;font-weight:500}
+article b{display:block;font-size:38px;margin-top:12px;position:relative;z-index:1}
+article:first-child{background:var(--ink);color:white}
+article:first-child span{color:#d3e5dd}
+article .scene{position:absolute;width:44%;bottom:-2%;right:-4%}
+article i{position:absolute;top:23px;right:24px;border-radius:50%;background:#e1f4e8;color:#217155;display:grid;place-items:center;width:35px;height:35px}
+article:last-child i{background:#fff2d9;color:#976319}
+.panel{margin-bottom:24px}
+.panel h2,.toolbar{padding:22px 25px}
+.toolbar{gap:12px;font-size:14px}
+.search{position:relative;margin-right:auto}
+.search svg{position:absolute;left:13px;top:12px;color:var(--muted)}
+.search input{padding-left:40px;width:280px}
+.scroll{overflow:auto}
+table{border-spacing:0;width:100%;text-align:left;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:15px 18px;border-top:1px solid #e9ede8}
+th{background:#f9faf7;color:var(--muted);font-weight:500;font-size:13px;padding-block:12px}
+th:first-child,td:first-child{padding-left:25px}
+td:last-child svg{display:block;color:#779088}
+tr[data-action]{cursor:pointer}
+tr[data-action]:hover,.row button:hover{background:#f5f9f6}
+.name{text-align:left;gap:13px}
+.cover{height:50px;width:35px;display:block;border-radius:2px 4px 4px 2px;box-shadow:inset 3px 0 #0002,1px 2px 2px #0002;background:linear-gradient(145deg,transparent 55%,#254d42 56%),radial-gradient(circle at 56% 42%,#f9cc86 20%,transparent 21%),#83af99}
+.c2{background:radial-gradient(circle at 72% 28%,#f7e8c2 11%,transparent 12%),linear-gradient(35deg,#46678c 35%,#263454 36%)}
+.c3{background:repeating-radial-gradient(circle at 15% 100%,#b45938 0 6px,#ffca78 7px 8px)}
+.c0{background:linear-gradient(135deg,#f6d8ac 35%,#88423a 36% 49%,#d68b65 50%)}
+.pill{background:#eeeff5;color:#515a72;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:600;display:inline-flex;align-items:center;gap:7px}
+.pill:before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.Pending{color:#92620a;background:#fff3d5}
+.Overdue,.Failed{color:#ac382c;background:#ffebe7}
+.Fully,.Success{color:#1e744b;background:#e3f5e9}
+footer,.empty{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 38px}
+.empty{padding:55px 15px}
+dialog{color:var(--ink);padding:32px;max-width:min(540px,94vw);max-height:88vh;overflow:auto;width:100%}
+dialog::backdrop{background:#0b282287}
+dialog h2{padding-right:58px;margin-bottom:18px}
+dialog p{margin-bottom:20px}
+.close{position:absolute;right:16px;top:22px;font-size:12px;padding:8px}
+dl{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;margin:24px 0 0}
+dt{color:var(--muted)}
+dd{text-align:right;margin:0;overflow-wrap:anywhere}
+pre{font:14px/1.65 "Segoe UI",sans-serif;white-space:pre-wrap;overflow-wrap:anywhere}
+#notice:not(:empty){position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:13px 20px;border-radius:10px;box-shadow:0 8px 35px #0002;width:max-content;max-width:95%}
+@media(min-width:721px) and (max-width:1100px){
+  article .scene{max-width:30%}
+  article:first-child b{font-size:clamp(24px,3.15vw,34px)}
+}
+@media(max-width:900px){
+  .totals{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  article{padding:20px}article b{font-size:32px}article .scene{width:31%}article i{right:12px;top:14px}
+  header>div{gap:4%}.welcome section{padding:32px 28px 0}.welcome h1{font-size:44px}form{padding:45px 10%}
+}
+@media(max-width:720px){
+  .welcome{display:block;max-width:440px;margin:16px auto}.welcome section{padding:24px}.welcome section div,.welcome .scene{display:none}
+  form{padding:30px 24px}header>div{flex-wrap:wrap;height:auto;padding-top:12px}
+  nav{order:3;width:100%;height:50px}.brand{font-size:25px}.account>span:nth-child(2){display:none}
+  .head{margin:26px 0 20px}h1{font-size:34px}
+  .totals{grid-template-columns:1fr 1fr;margin-bottom:20px}article{padding:16px}article:first-child{grid-column:span 2}
+  article b{font-size:29px;margin-top:6px}article i{display:none}article .scene{width:154px;right:0}
+  .toolbar{flex-wrap:wrap;gap:8px;padding:14px}.search,.search input{width:100%}select{flex:1}
+  .panel h2{padding:18px}td,th{padding:12px}td:first-child,th:first-child{padding-left:16px}
+  dialog{padding:24px 18px}
+  article:not(:first-child) b{font-size:clamp(19px,5.8vw,29px);letter-spacing:-.5px}
+  article:first-child b{font-size:clamp(22px,6.5vw,30px)}
+  article .scene{max-width:40%}
+  .scroll table,.scroll tbody{display:block;white-space:normal}
+  .scroll thead{position:absolute;clip-path:inset(100%);height:1px;width:1px;overflow:hidden}
+  .scroll tbody tr{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:16px;border-top:1px solid var(--border)}
+  .scroll tbody td,.scroll tbody td:first-child{border:none;padding:0}
+  .scroll td:before{content:attr(data-label);display:block;font-size:12px;color:var(--muted)}
+  .scroll tr[data-action] td:first-child:before,.scroll td[data-label=""]{display:none}
+  .scroll td:first-child{grid-column:1/-1}
+  .scroll td .pill{margin-top:2px}
+}

@@ -1,0 +1,7 @@
+Build BookLeaf, a responsive author royalty portal for an Indian publisher. Use native Bubble data, email/password login and workflows. A User has a role and an optional Author profile. Each Author has books. Each Book has payout records. Only admins can see Notification records. Restrict authors to their own data.
+
+After login, authors see three INR totals for earned, paid and pending, a My Books repeating group and payout history. Show title, copies, earned, paid, pending, last payout and a text badge. Open a book to show ISBN, genre, MRP, publication date, platforms and production status. Green means fully paid, amber means pending, red means pending for over 90 days since last payout or publication. Unpublished books show their production status.
+
+Admins see searchable authors with city and payout status filters, book count, earnings and pending amount. Author detail includes their books and payouts and a Generate & Send Royalty Summary button. Add a bulk action for all authors with pending royalties and a notification log with queued, success and failure states, time and a popup to read each draft. Leave the external n8n connection for manual configuration.
+
+Use dark forest green, warm white, a serif heading, simple sans-serif labels, horizontal navigation, generous spacing, a small stack of illustrated books and compact tables that turn into labeled rows on phones.

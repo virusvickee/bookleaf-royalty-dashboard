@@ -1,0 +1,49 @@
+{
+  "requestId": "fixture-1",
+  "author": {
+    "id": "A1",
+    "name": "Ananya Rao",
+    "books": [
+      {
+        "id": "B1",
+        "title": "Where the River Turns",
+        "status": "Published",
+        "publishedOn": "2025-11-18",
+        "copies": 842,
+        "earned": 33680,
+        "paid": 24700,
+        "lastPayout": "2026-11-20"
+      },
+      {
+        "id": "B2",
+        "title": "A Sky Full of Letters",
+        "status": "Published",
+        "publishedOn": "2026-04-05",
+        "copies": 516,
+        "earned": 15480,
+        "paid": 15480,
+        "lastPayout": "2026-10-28"
+      },
+      {
+        "id": "B3",
+        "title": "The Last Monsoon",
+        "status": "Published",
+        "publishedOn": "2026-11-03",
+        "copies": 210,
+        "earned": 7350,
+        "paid": 0,
+        "lastPayout": null
+      },
+      {
+        "id": "B4",
+        "title": "Postcards from Home",
+        "status": "In production",
+        "publishedOn": null,
+        "copies": 0,
+        "earned": 0,
+        "paid": 0,
+        "lastPayout": null
+      }
+    ]
+  }
+}

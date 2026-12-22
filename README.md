@@ -69,9 +69,9 @@ npm.cmd test
 
 ## Submission checklist
 
-1. **Bubble Application:** Share **Live Preview URL** + test credentials (**1 Author** + **1 Admin**) and **Editor URL** (`Everyone can view` enabled; Collaborator invite for `musavir@bookleafpub.in` is plan-gated on Bubble Free).
-2. **n8n Cloud Setup (`virus1234.app.n8n.cloud`):**
-   - Published live workflows: `Generate and Send BookLeaf Royalty Summary` (`Rzi3n6rQkJeTJYjR`, `POST /webhook/bookleaf-royalty`) and `Log BookLeaf Workflow Errors` (`fQ7bBNiVVkwxot9P`), backed by Data Tables `bookleaf_royalty_logs` (`WhktImQAn9cyYfNH`) and `bookleaf_workflow_errors` (`cmNviyt9ztSc6nAh`).
+1. **Bubble Application:** Share **Live Preview URL** + test credentials (**1 Author** + **1 Admin**) and **Editor URL** (`Everyone can view` enabled; direct collaborator invite is plan-gated on Bubble Free).
+2. **n8n Cloud Setup:**
+   - Published live workflows: `Generate and Send BookLeaf Royalty Summary` (`POST /webhook/bookleaf-royalty`) and `Log BookLeaf Workflow Errors`, backed by Data Tables `bookleaf_royalty_logs` and `bookleaf_workflow_errors`.
    - Exported JSON files: [n8n/royalty-summary-cloud.json](n8n/royalty-summary-cloud.json) and [n8n/error-handler.json](n8n/error-handler.json) (plus portable [n8n/royalty-summary.json](n8n/royalty-summary.json)).
-3. **Documentation:** [README.md](README.md) and [bubble/SETUP.md](bubble/SETUP.md) covering database schema, Bubble ↔ n8n integration, Appendix A prompt strategy, error handling, and Bubble Free-plan workarounds.
+3. **Documentation:** [README.md](README.md) covering database schema, Bubble ↔ n8n integration, Appendix A prompt strategy, error handling, and Bubble Free-plan workarounds.
 4. **Screen Recording (3–5 min):** Walk through Author portal, Admin portal, triggering `"Generate & Send Royalty Summary"`, Notification Log draft output, and n8n Cloud `Executions`.

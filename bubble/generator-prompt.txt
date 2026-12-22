@@ -1,7 +1,24 @@
-Build BookLeaf, a responsive author royalty portal for an Indian publisher. Use native Bubble data, email/password login and workflows. A User has a role and an optional Author profile. Each Author has books. Each Book has payout records. Only admins can see Notification records. Restrict authors to their own data.
+Build BookLeaf, a responsive author royalty portal for BookLeaf Publishing (India & US). Use native Bubble data types, email/password authentication, and strict privacy rules.
 
-After login, authors see three INR totals for earned, paid and pending, a My Books repeating group and payout history. Show title, copies, earned, paid, pending, last payout and a text badge. Open a book to show ISBN, genre, MRP, publication date, platforms and production status. Green means fully paid, amber means pending, red means pending for over 90 days since last payout or publication. Unpublished books show their production status.
+Data types:
+- User: role (Option Set: Author, Admin, Callback), author (optional Author link).
+- Author: author_id, name, email, phone, city, joined_date.
+- Book: book_id, author (Author), title, isbn, genre, publication_date, status, mrp, author_royalty_per_copy, total_copies_sold, total_royalty_earned, royalty_paid, royalty_pending, last_royalty_payout_date, print_partner, available_on.
+- Payout: payout_id, book (Book), author (Author), payout_date, amount, note.
+- Notification: author (Author), status (Queued/Success/Failed), subject, message, error, completedAt.
 
-Admins see searchable authors with city and payout status filters, book count, earnings and pending amount. Author detail includes their books and payouts and a Generate & Send Royalty Summary button. Add a bulk action for all authors with pending royalties and a notification log with queued, success and failure states, time and a popup to read each draft. Leave the external n8n connection for manual configuration.
+Privacy: Authors only read their own Author, Book, and Payout records and cannot access Notification. Admins access all records.
 
-Use dark forest green, warm white, a serif heading, simple sans-serif labels, horizontal navigation, generous spacing, a small stack of illustrated books and compact tables that turn into labeled rows on phones.
+Author portal:
+- Consolidated INR cards (Total Earned, Total Paid, Pending Payout) with note when total pending is below the ₹1,000 rollover threshold.
+- My Books repeating group showing title, copies sold, earned, paid, pending, last payout date, and status badge (Green = Fully paid; Yellow = Pending within 90 days or below ₹1,000 minimum threshold; Red = Overdue >90 days with >=₹1,000 pending; Grey = In Production - Cover Design / Typesetting).
+- Clicking a book opens a detail popup showing ISBN, genre, publication date, MRP, royalty per copy, print partner, and available_on platforms.
+- Payout history repeating group ordered newest first.
+
+Admin portal:
+- Searchable Author Overview with city filter, payout status filter (Fully paid / Pending / Overdue), book count, total earned, and pending payouts.
+- Bulk Send Royalty Summaries button calling the n8n webhook once per author with pending royalties > 0.
+- Author Detail View showing books, payout history, contact details, and a "Generate & Send Royalty Summary" button with loading/error handling and duplicate-click prevention.
+- Notification Log repeating group ordered by Created Date descending, showing author, IST timestamp, status badge, error text, and a popup to read the full AI-generated email draft.
+
+Visual style: Dark forest green (#153e38), warm off-white background (#f6f7f2), Georgia serif headings, clean sans-serif body, horizontal header navigation, and responsive tables that stack into labeled cards on mobile.

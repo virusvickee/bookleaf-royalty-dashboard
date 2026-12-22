@@ -2,17 +2,21 @@
 :root{--ink:#153e38;--muted:#647670;--border:#e0e6df;--paper:#f6f7f2;color:var(--ink);background:var(--paper);font:15px/1.5 "Segoe UI",Arial,sans-serif}
 body,h1,h2,p{margin:0}
 h1,h2,.brand,.totals b{font:normal 42px/1.15 Georgia,serif;letter-spacing:-1.4px}
+h1,h2{text-wrap:balance;scroll-margin-top:24px}
 h2{font-size:25px;letter-spacing:-.6px}
 p,em,footer{color:var(--muted)}
 p{margin-top:8px}
 em{display:block;font:13px/1.6 "Segoe UI",sans-serif}
 small{font-weight:600;letter-spacing:2px;font-size:11px}
-button,input,select{color:inherit;font:inherit}
-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;cursor:pointer;background:none;border:0;padding:0}
-button:hover{color:#33796b}
+button,input,select,a{color:inherit;font:inherit;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;cursor:pointer;background:none;border:0;padding:0;transition:background-color .15s ease,color .15s ease}
+button:hover:not(:disabled){color:#33796b}
+button:disabled{opacity:.65;cursor:not-allowed}
 button.primary{background:var(--ink);border-radius:9px;padding:12px 19px;color:white;font-size:14px}
-button.primary:hover{background:#246057}
-input,select,.row button{background:white;border:1px solid #ccd6ce;border-radius:8px;padding:10px 13px;min-width:0}
+button.primary:hover:not(:disabled){background:#246057}
+input,select,.row button{background-color:white;color:var(--ink);border:1px solid #ccd6ce;border-radius:8px;padding:10px 13px;min-width:0}
+.skip{position:absolute;left:-9999px;top:12px;background:var(--ink);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600;z-index:100}
+.skip:focus-visible{left:16px}
 :focus-visible{outline:3px solid #d08737;outline-offset:2px}
 main,header>div{max-width:1180px;width:92%;margin:auto}
 .brand{display:inline-flex;align-items:center;font-size:29px;gap:9px;font-weight:bold}
@@ -28,9 +32,10 @@ form label{display:block;font-weight:600;margin-top:24px;font-size:14px}
 form input{width:100%;margin-top:6px;font-weight:400}
 form .primary{width:100%;margin-top:22px}
 hr{border:none;border-top:1px solid var(--border);margin:30px 0 20px}
-.row{display:flex;gap:10px;margin-top:11px}
-.row button{flex:1;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:11px}
+.row button{flex:1 1 45%;font-size:13px;padding:9px 10px}
 .hint{font-size:13px;margin-top:16px}
+.hint code{background:#f0f4f1;padding:2px 6px;border-radius:4px;font-size:12px}
 header{background:white;border-bottom:1px solid var(--border)}
 header>div,.account,nav,.head,.toolbar{display:flex;align-items:center}
 header>div{gap:7%;height:80px}
@@ -61,14 +66,16 @@ article:last-child i{background:#fff2d9;color:#976319}
 .search input{padding-left:40px;width:280px}
 .scroll{overflow:auto}
 table{border-spacing:0;width:100%;text-align:left;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}
-th,td{padding:15px 18px;border-top:1px solid #e9ede8}
+th,td{padding:15px 14px;border-top:1px solid #e9ede8}
 th{background:#f9faf7;color:var(--muted);font-weight:500;font-size:13px;padding-block:12px}
 th:first-child,td:first-child{padding-left:25px}
 td:last-child svg{display:block;color:#779088}
 tr[data-action]{cursor:pointer}
 tr[data-action]:hover,.row button:hover{background:#f5f9f6}
-.name{text-align:left;gap:13px}
-.cover{height:50px;width:35px;display:block;border-radius:2px 4px 4px 2px;box-shadow:inset 3px 0 #0002,1px 2px 2px #0002;background:linear-gradient(145deg,transparent 55%,#254d42 56%),radial-gradient(circle at 56% 42%,#f9cc86 20%,transparent 21%),#83af99}
+.name{text-align:left;gap:13px;white-space:normal}
+.name>span{min-width:0}
+.name em{line-height:1.45}
+.cover{flex-shrink:0;height:50px;width:35px;display:block;border-radius:2px 4px 4px 2px;box-shadow:inset 3px 0 #0002,1px 2px 2px #0002;background:linear-gradient(145deg,transparent 55%,#254d42 56%),radial-gradient(circle at 56% 42%,#f9cc86 20%,transparent 21%),#83af99}
 .c2{background:radial-gradient(circle at 72% 28%,#f7e8c2 11%,transparent 12%),linear-gradient(35deg,#46678c 35%,#263454 36%)}
 .c3{background:repeating-radial-gradient(circle at 15% 100%,#b45938 0 6px,#ffca78 7px 8px)}
 .c0{background:linear-gradient(135deg,#f6d8ac 35%,#88423a 36% 49%,#d68b65 50%)}
@@ -79,7 +86,7 @@ tr[data-action]:hover,.row button:hover{background:#f5f9f6}
 .Fully,.Success{color:#1e744b;background:#e3f5e9}
 footer,.empty{text-align:center;color:var(--muted);font-size:13px;padding:10px 0 38px}
 .empty{padding:55px 15px}
-dialog{color:var(--ink);padding:32px;max-width:min(540px,94vw);max-height:88vh;overflow:auto;width:100%}
+dialog{color:var(--ink);padding:32px;max-width:min(540px,94vw);max-height:88vh;overflow:auto;width:100%;overscroll-behavior:contain}
 dialog::backdrop{background:#0b282287}
 dialog h2{padding-right:58px;margin-bottom:18px}
 dialog p{margin-bottom:20px}
@@ -119,4 +126,7 @@ pre{font:14px/1.65 "Segoe UI",sans-serif;white-space:pre-wrap;overflow-wrap:anyw
   .scroll tr[data-action] td:first-child:before,.scroll td[data-label=""]{display:none}
   .scroll td:first-child{grid-column:1/-1}
   .scroll td .pill{margin-top:2px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important}
 }

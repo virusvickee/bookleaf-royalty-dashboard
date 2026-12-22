@@ -1,0 +1,79 @@
+{
+  "name": "Log BookLeaf Workflow Errors",
+  "nodes": [
+    {
+      "id": "e05918ec-93e9-4946-8ba2-2886f396264d",
+      "name": "Capture Workflow Error",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "07b5d216-7d57-43f4-8681-f9533a595286",
+      "name": "Log Error to Data Table",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        224,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "cmNviyt9ztSc6nAh"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "workflowId": "={{ $('Capture Workflow Error').item.json.workflow?.id || '' }}",
+            "workflowName": "={{ $('Capture Workflow Error').item.json.workflow?.name || '' }}",
+            "executionId": "={{ String($('Capture Workflow Error').item.json.execution?.id || '') }}",
+            "executionUrl": "={{ $('Capture Workflow Error').item.json.execution?.url || '' }}",
+            "failedNode": "={{ $('Capture Workflow Error').item.json.execution?.lastNodeExecuted || '' }}",
+            "errorMessage": "={{ $('Capture Workflow Error').item.json.execution?.error?.message || 'Unknown error' }}",
+            "occurredAt": "={{ $('Capture Workflow Error').item.json.execution?.error?.timestamp ? DateTime.fromMillis($('Capture Workflow Error').item.json.execution.error.timestamp).toISO() : $now.toISO() }}"
+          },
+          "schema": [
+            { "id": "workflowId", "displayName": "workflowId", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "workflowName", "displayName": "workflowName", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "executionId", "displayName": "executionId", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "executionUrl", "displayName": "executionUrl", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "failedNode", "displayName": "failedNode", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "errorMessage", "displayName": "errorMessage", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true },
+            { "id": "occurredAt", "displayName": "occurredAt", "required": false, "defaultMatch": false, "display": true, "type": "string", "canBeUsedToMatch": true }
+          ]
+        },
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Capture Workflow Error": {
+      "main": [
+        [
+          {
+            "node": "Log Error to Data Table",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [
+    { "name": "bookleaf" },
+    { "name": "error-handler" }
+  ],
+  "pinData": {}
+}

@@ -1,6 +1,9 @@
 .env*
 node_modules/
 *.pdf
+*.md
+!README.md
+*.csv
 bookleaf_sample_data*.json
 *.pem
 *.key

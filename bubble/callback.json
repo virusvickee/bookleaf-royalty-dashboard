@@ -1,9 +1,9 @@
 {
   "requestId": "fixture-1",
-  "authorId": "A1",
-  "completedAt": "2026-12-21T13:55:16.609Z",
+  "authorId": "AUTH007",
+  "completedAt": "2026-12-22T15:16:59.170Z",
   "status": "Success",
-  "subject": "Your BookLeaf royalty summary",
-  "message": "Dear Ananya Rao,\n\nHere is a closer look at your book sales and royalties.\n\nWhere the River Turns — 842 copies sold\nEarned ₹33,680.00 · Paid ₹24,700.00 · Pending ₹8,980.00\n\nA Sky Full of Letters — 516 copies sold\nEarned ₹15,480.00 · Paid ₹15,480.00 · Pending ₹0.00\n\nThe Last Monsoon — 210 copies sold\nEarned ₹7,350.00 · Paid ₹0.00 · Pending ₹7,350.00\n\nPostcards from Home — In production (not yet published)\n\nYour totals\nEarned ₹56,510.00 · Paid ₹40,180.00 · Pending ₹16,330.00\n\nRoyalties follow a quarterly cycle. Payment is normally expected within 45 days after the relevant quarter ends.\n\nThank you for sharing your work with our readers.\n\nWarm regards,\nBookLeaf Publishing",
+  "subject": "Your BookLeaf Publishing Royalty Summary",
+  "message": "Dear Sneha Kulkarni,\n\nThank you for partnering with BookLeaf Publishing. Here is an updated summary of your book sales and royalty standing.\n\nThe Algorithm of Love (BK011) — 1567 copies sold\nEarned ₹39,175.00 · Paid ₹35,000.00 · Pending ₹4,175.00\nLast payout: 2025-11-15 | Print partner: Repro India | Available on: Amazon India, Flipkart, Amazon US, BookLeaf Store\n\nCtrl+Alt+Delete My Ex (BK012) — 723 copies sold\nEarned ₹21,690.00 · Paid ₹18,000.00 · Pending ₹3,690.00\nLast payout: 2025-10-15 | Print partner: In-House | Available on: Amazon India, Flipkart, BookLeaf Store\n\nMidnight in Mysore (BK013) — In Production - Cover Design (not yet published; no sales or royalties yet)\n\nConsolidated Totals\nEarned ₹60,865.00 · Paid ₹53,000.00 · Pending ₹7,865.00\n\nPayout Status: Overdue balance detected. We sincerely apologize for the delay on our end. BookLeaf calculates royalties quarterly (80/20 net profit split) and pays via bank transfer within 45 days after quarter end (current Q4 2026 ends 2026-12-31; 45-day window closes 2027-02-14). Our finance & operations team is reviewing your account and will get back to you within 48 hours with an exact payout update.\n\nWe own the delay on your pending payout and our team will share an update within 48 hours. Meanwhile, Midnight in Mysore remains in Cover Design, and we will notify you as soon as proofs are ready for approval.\n\nPlease let us know if you have any updates to your linked bank account or cover feedback so we can keep things moving smoothly.\n\nWarm regards,\nTeam BookLeaf Publishing",
   "error": ""
 }

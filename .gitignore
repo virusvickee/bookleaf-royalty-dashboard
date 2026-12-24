@@ -4,6 +4,9 @@ node_modules/
 *.md
 !README.md
 *.csv
+*.mp4
+*.mkv
+*.mov
 bookleaf_sample_data*.json
 *.pem
 *.key

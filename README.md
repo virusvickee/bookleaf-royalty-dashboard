@@ -69,9 +69,9 @@ npm.cmd test
 
 ## Submission checklist
 
-1. **Bubble Application:** Share **Live Preview URL** + test credentials (**1 Author** + **1 Admin**) and **Editor URL** (`Everyone can view` enabled; direct collaborator invite is plan-gated on Bubble Free).
+1. **Bubble Application:** Live Preview URL + view-only Editor URL (`Everyone can view` enabled; direct collaborator invite is plan-gated on Bubble Free). Test accounts: `priya.sharma@email.com` (Author, linked to `AUTH001` Priya Sharma) and `admin@bookleaf.test` (Admin) — credentials shared in the submission email.
 2. **n8n Cloud Setup:**
    - Published live workflows: `Generate and Send BookLeaf Royalty Summary` (`POST /webhook/bookleaf-royalty`) and `Log BookLeaf Workflow Errors`, backed by Data Tables `bookleaf_royalty_logs` and `bookleaf_workflow_errors`.
    - Exported JSON files: [n8n/royalty-summary-cloud.json](n8n/royalty-summary-cloud.json) and [n8n/error-handler.json](n8n/error-handler.json) (plus portable [n8n/royalty-summary.json](n8n/royalty-summary.json)).
 3. **Documentation:** [README.md](README.md) covering database schema, Bubble ↔ n8n integration, Appendix A prompt strategy, error handling, and Bubble Free-plan workarounds.
-4. **Screen Recording (3–5 min):** Walk through Author portal, Admin portal, triggering `"Generate & Send Royalty Summary"`, Notification Log draft output, and n8n Cloud `Executions`.
+4. **Screen Recording (3–5 min):** Recorded 4m 21s walkthrough covering Author portal, Admin portal, live summary trigger, Notification Log draft output, and n8n Cloud `Executions` + Error Handler.
